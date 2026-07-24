@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   shortName: "SmartUAE",
   url: "https://smartuaeguide.com",
   description: "Money, tools, and expat life in UAE with simple guides.",
-  email: "contact@smartuaeguide.com",
+  email: "dawoodfaisal19@gmail.com",
   logo: "/uae-guide-logo.png",
 } as const;
 
